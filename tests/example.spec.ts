@@ -1,10 +1,10 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../src/pages/LoginPage';
 
-test.only('has title', async ({ page }) => {
+test('has title', async ({ page }) => {
   const loginPage = new LoginPage(page);
   await loginPage.goto();
-
+  // add a comment to explain what the next line does
   // Expect a title "to contain" a substring.
   await expect(page).toHaveTitle(/Playwright/);
 });
