@@ -1,0 +1,56 @@
+{
+  "compilerOptions": {
+    // Type-check only: Playwright transpiles TS on its own
+    "noEmit": true,
+
+    // Environment
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"], // DOM is needed for page.evaluate() code
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+
+    // Interop
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true, // forces `import type` for types
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+
+    // Strictness
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noUncheckedSideEffectImports": true,
+    "exactOptionalPropertyTypes": false, // often clashes with Playwright option types
+
+    // Code quality
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "allowUnreachableCode": false,
+
+    // Optional path aliases (no baseUrl needed; it's deprecated in TS 6)
+    "paths": {
+      "@pages/*": ["./src/pages/*"],
+      "@utils/*": ["./src/utils/*"],
+      "@fixtures/*": ["./src/fixtures/*"]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "tests/**/*.ts",
+    "playwright.config.ts",
+    "eslint.config.*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "playwright-report",
+    "test-results",
+    "reports"
+  ]
+}
