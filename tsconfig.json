@@ -35,22 +35,13 @@
 
     // Optional path aliases (no baseUrl needed; it's deprecated in TS 6)
     "paths": {
+      "@config": ["./src/config/index.ts"],
+      "@config/*": ["./src/config/*"],
       "@pages/*": ["./src/pages/*"],
       "@utils/*": ["./src/utils/*"],
       "@fixtures/*": ["./src/fixtures/*"]
     }
   },
-  "include": [
-    "src/**/*.ts",
-    "tests/**/*.ts",
-    "playwright.config.ts",
-    "eslint.config.*"
-  ],
-  "exclude": [
-    "node_modules",
-    "dist",
-    "playwright-report",
-    "test-results",
-    "reports"
-  ]
+  "include": ["src/**/*.ts", "tests/**/*.ts", "playwright.config.ts", "eslint.config.*"],
+  "exclude": ["node_modules", "dist", "playwright-report", "test-results", "reports"]
 }

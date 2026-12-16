@@ -1,4 +1,9 @@
 
+# Local environment secrets
+env/
+.env.local
+.env.*.local
+
 # Playwright
 node_modules/
 /test-results/
